@@ -1,0 +1,17 @@
+# Materials# 
+To build a quad, you basically need:
+- 4 propellers (two counterclockwise and two clockwise, ideally with different colors for the front and back props, for example 1 green CW, 1 green CCW, one red CW, and one red CCW)
+- 4 brushless motors
+- 4 speed controllers, needed to operate the motors
+- 1 Flight Controller, which controls the motors and makes the quad flyable
+- 1 Lithium Polymer battery and a charger
+- 1 Radio-Control transmitter and receiver
+- 2 spars to mount the motors on
+- 4 motor mounts to place the motors on the spars
+- 4 spar mounts to place the spars on the fuselage
+- a bunch of wires, and possibly a power distribution board, to connect everything together
+
+You'll probably want a camera of some kind to mount on the quad, as taking pictures or video is usually the point of having the quad in the first place!
+
+Optionally you will want a GPS receiver, telemetry radio, and video transmitter and monitor; this allows "first person view" (FPV) piloting, or better photo/video acquisition as you can see what you're shooting.
+
