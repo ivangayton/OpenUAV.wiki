@@ -1,5 +1,5 @@
 # Materials
-To build a quad, you basically need:
+To build a quad, you basically need the gear below (this description is generic; see the materials list in the repo for links and exact specifications):
 - 4 propellers (two counterclockwise and two clockwise, ideally with different colors for the front and back props, for example 1 green CW, 1 green CCW, one red CW, and one red CCW)
 - 4 brushless motors
 - 4 speed controllers, needed to operate the motors
