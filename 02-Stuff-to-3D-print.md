@@ -17,7 +17,13 @@ An alternative to the combo motor mounts is to print 4 extra T-mounts, and 4 of 
 
 ## For 16-20mm bamboo
 
-Print 4 of the "Motor mount for 20mm bamboo spar and D2830 motor." 
+Print 4 of the "Motor mount for 20mm bamboo spar and D2830 motor." Those are necessary no matter what, but for the rest you have some choices!
+
+You need something to put on the opposite side of each motor mount to clamp it to the spar.  You can print 4 more "Motor mount for 20mm bamboo spar and D2830 motor" and use the extra motor mounts as clamps; put two motor mounts facing each other on either side of the bamboo, put bolts in them to clamp them together over the bamboo, and Bob's your uncle.  This way, if a motor mount breaks, you can just reverse them and continue.  Alternately, you can save a bit of printing time by printing either 4 of the "Motor mount bottom clamp for 20mm bamboo spar" or 4 of the "Motor mount bottom clamp half-width for 20mm bamboo spar" (this saves a bit of printing and weight, and the full-width bottom clamp is probably stronger than needed).  
+
+Now you need to mount the spars onto the fuselage.  You'll need 4 of either the "Spar T-mount for 20mm bamboo" or 4 of the "Spar T-mount half-width for 20mm bamboo".  We usually use the half-width, as the full width is not necessary unless you're using particularly soft foam for your fuselage.  To clamp these onto the spars, you'll need 4 more "Motor mount bottom clamp for 20mm bamboo spar" (or the half-width equivalent if you've used half-width T-mounts).  
+
+So for a quad with bamboo spars, you'll be printing 16 pieces altogether: 4 motor mounts, 4 clamps for the motor mounts, 4 T-mounts, and 4 clamps for the T-mounts.  Whether you use full or half-width for the clamps and T-mounts is up to you, but we recommend the half-width unless you have a specific reason to want more strength.  
 
 # How to print
 The two materials usually used in 3D printing are ABS (Acrylonitrile butadiene styrene) or PLA (Polylactic Acid).  ABS has a bit more flexibility and give, while PLA is stiffer and more brittle.  For this reason, ABS is a much better choice for these parts, which are intended to flex a little bit to grip onto the spars.  PLA does work, but is more likely to crack if over-tightened, and we don't recommend it unless you have no way to print with ABS.
