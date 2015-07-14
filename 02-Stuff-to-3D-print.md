@@ -13,7 +13,11 @@ Please don't use anything flimsier; if you use, for example 10mm carbon fiber yo
 ## For 15mm carbon fiber
 If you are using 15mm carbon fiber, you will need to print 4 of the "Combo_motor_mount_for_15mm_spar_D2830_motor", and 4 of the "Tmount 15mm rod 10mm thickness."  The T-mounts allow you to strap the spars onto the fuselage, and the motor mounts do just what it says on the box (mount the motors).  
 
-An alternative to the combo motor mounts is to print 4 extra T-mounts, and 4 of the "Motor_mount_X"; this obliges you to use small bolts to attach the x-mounts onto the t-mounts, but.  
+An alternative to the combo motor mounts is to print 4 extra T-mounts, and 4 of the "Motor_mount_X"; this obliges you to use small bolts to attach the x-mounts onto the t-mounts but means all of your mounts are interchangeable (both mounting the spars and motors is done with the T-mounts).  
+
+## For 16-20mm bamboo
+
+Print 4 of the "Motor mount for 20mm bamboo spar and D2830 motor." 
 
 # How to print
 The two materials usually used in 3D printing are ABS (Acrylonitrile butadiene styrene) or PLA (Polylactic Acid).  ABS has a bit more flexibility and give, while PLA is stiffer and more brittle.  For this reason, ABS is a much better choice for these parts, which are intended to flex a little bit to grip onto the spars.  PLA does work, but is more likely to crack if over-tightened, and we don't recommend it unless you have no way to print with ABS.
