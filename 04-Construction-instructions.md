@@ -18,4 +18,8 @@ Take the red 12-guage wire you ordered, and cut 6 pieces:
 
 Get some "blu-tack" or other putty.  Place four blobs on a flat, clean surface, in a square about 10cm on a side.  Then add two more blobs on the diagonal, for a total of six.  Now place your 4 motor wires in a + pattern, touching in the middle and held down by the first four blobs of putty (the square).  Add your power module and battery wires on the diagonal, also touching the central point. 
 
-You should now have 6 wires, all held firmly by putty, touching in the centre.  Grab a soldering iron, and heat them all up, and then apply some solder.  You should end up with something that looks like a nice shiny star in the centre of the wires; try to make sure that all wires are nicely "wetted" with solder (you might have to turn the whole assembly over, like flipping a pancake, to thoroughly wet all wires).  Wrap it up with electrical tape, making sure there's no exposed wire or solder, and then make another one with the black wires!
+You should now have 6 wires, all held firmly by putty, touching in the centre.  Grab a soldering iron, and heat them all up, and then apply some solder.  You should end up with something that looks like a nice shiny star in the centre of the wires; try to make sure that all wires are nicely "wetted" with solder (you might have to turn the whole assembly over, like flipping a pancake, to thoroughly wet all wires).  
+
+We recommend then adding another, small (servo-lead size) wire to the star (you should be able to add this by hand).  That will be useful for other bits, like a camera gimbal, some LED lights, or whatever.
+
+Wrap the star up with electrical tape, making sure there's no exposed wire or solder, and then make another one with the black wires!
